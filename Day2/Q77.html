@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            background-color: rgb(61, 175, 250);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card {
+            background-color: white;
+            height: 380px;
+            width: 280px;
+            border-radius: 10px;
+            text-align: center;
+            padding-top: 15px;
+              box-shadow: 15px 15px 20px rgb(0, 0, 0);
+        }
+
+        .heading {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 20px;
+            font-variant: small-caps;
+
+        }
+
+        .princing {
+            font-family: sans-serif;
+
+
+
+        }
+
+        #num {
+            font-size: 30px;
+        }
+
+        .blu-btn {
+            color: white;
+            background-color: #1e8dd5;
+            border-radius: 20px;
+            border: 0px;
+            width: 150px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+
+        }
+
+        .list {
+            text-align: left;
+            font-size: 12PX;
+            /* border: solid black; */
+            width: 190px;
+            /* margin-left: 10px; */
+            list-style: none;
+        }
+
+        .window {
+
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .upper {
+            color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .para {
+            font-size: 17px;
+            text-align: center;
+            margin: 0;
+            width: 50vw;
+        }
+
+        .head1 {
+            font-size: 40px;
+            font-weight: bolder;
+        }
+        .window{
+         
+            width: 60vw;
+        }
+
+        .checked {}
+
+        .unchecked {
+            text-decoration-line:line-through;
+        }
+    </style>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="upper">
+        <div class="head1">Bootstrap Pricing Table</div>
+        <div class="para">
+            <p>Easily create a classy pricing table in bootstrap 4.Bootstarp snippet by Bootstrapious</p>
+        </div>
+
+    </div>
+
+
+    <div class="window">
+        <div class="card">
+            <div class="heading">basic</div>
+            <div class="princing"><span id="num">$199</span><span>/month</span></div>
+
+            <ul class="list">
+                <li class="checked"><span class="icon">✔️</span> Lorem, ipsum dolor sit amet </li>
+                <li class="checked"><span class="icon">✔️</span>consectetur adipisicing elit. </li>
+                <li class="checked"><span class="icon">✔️</span> voluptatibus maiores commod,</li>
+                <li class="unchecked"> dignissimos optio labore fugiat quae quod</li>
+                <li class="unchecked"> hic quam earum voluptatem deserunt deleniti error! Animi, amet tempora?</li>
+            </ul>
+
+            <button class="blu-btn">Subscribe</button>
+        </div>
+        <div class="card">
+            <div class="heading">PRO</div>
+            <div class="princing"><span id="num">$399</span><span>/month</span></div>
+
+            <ul class="list">
+                <li class="checked"><span class="icon">✔️</span>Lorem, ipsum dolor sit amet </li>
+                <li class="checked"><span class="icon">✔️</span> consectetur adipisicing elit. Vero </li>
+                <li class="checked"> <span class="icon">✔️</span>voluptatibus maiores commodi dolores libero,</li>
+                <li class="unchecked"> dignissimos optio labore fugiat quae quod</li>
+                <li class="unchecked"> hic quam earum voluptatem deserunt deleniti error! Animi, amet tempora?</li>
+            </ul>
+
+            <button class="blu-btn">Subscribe</button>
+        </div>
+        <div class="card">
+            <div class="heading">enterprice</div>
+            <div class="princing"><span id="num">$899</span><span>/month</span></div>
+
+            <ul class="list">
+                <li class="checked"><span class="icon">✔️</span>Lorem, ipsum dolor sit amet </li>
+                <li class="checked"> <span class="icon">✔️</span>consectetur adipisicing elit. Vero </li>
+                <li class="checked"><span class="icon">✔️</span> voluptatibus maiores commodi dolores libero,</li>
+                <li class="unchecked"> dignissimos optio labore fugiat quae quod</li>
+                <li class="unchecked"> hic quam earum voluptatem deserunt deleniti error! Animi, amet tempora?</li>
+            </ul>
+
+            <button class="blu-btn">Subscribe</button>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

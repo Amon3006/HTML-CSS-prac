@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container {
+            height: 70vh;
+            width: 70vh;
+            background-color: rgb(160, 252, 0);
+            display: flex;
+            flex-direction: column;
+            text-align: justify;
+
+            
+        }
+        .inner_container {
+            height: max-content;
+            border: 10px;
+            display: flex;
+            flex-direction: row;
+        }
+        
+        .redbox {
+            font-family: sans-serif;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            justify-content: center;
+            background-color: red;
+            width: 100%;
+            text-align: center;
+            font-size: 40px;
+            height: 100px;
+        }
+
+        .bluebox {
+            font-family: sans-serif;
+            background-color: lightskyblue;
+            text-align: left;
+            padding: 20px;
+
+            width: 30%;
+            height: 60vh;
+
+        }
+        #p1{
+            margin: 0;
+        }
+        #p2{
+            font-family: sans-serif;
+            margin: 50px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="redbox"> Home page</div>
+        <div class="inner_container">
+             <div class="bluebox"> <p id="p1">Q1</p> <p id="p1">Q2</p><p id="p1">Q3</p></div>
+            <p id ="p2">computer is a machine that can be programmed to
+                    carry out sequences of arithmetic or logical operations automatically.
+                    Modern computers can perform generic sets</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
